@@ -1,0 +1,22 @@
+
+customer_id,name,city,load_date
+101,  rahul sharma ,Hyderabad,2026-10-10
+102,PRIYA REDDY,chennai,2026-10-10
+103,Amit Kumar, Mumbai ,2026-10-10
+104,Sneha Rao,PUNE,2026-10-11
+105,Ravi Teja,,2026-10-11
+106,,Delhi,2026-10-11
+107,Neha Singh,Bangalore,2026-10-11
+108,Arjun Patel,hyderabad,2026-10-12
+109,Pooja Verma,Mumbai,2026-10-12
+110,Kiran Rao,Chennai,2026-10-12
+111,Manoj Kumar,Pune,2026-10-12
+112,Divya Reddy,Bangalore,2026-10-13
+113,  meena devi, Delhi ,2026-10-13
+114,Varun Das,Mumbai,2026-10-13
+115,Priya Reddy,Chennai,2026-10-13
+115,Priya Reddy,Chennai,2026-10-13
+,Unknown Customer,Hyderabad,2026-10-14
+118,Sanjay Kumar,Kolkata,invalid-date
+119,Anjali Nair,   ,2026-10-14
+ABC,Test User,Jaipur,2026-10-14

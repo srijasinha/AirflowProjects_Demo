@@ -1,0 +1,18 @@
+source_table,customer_id,name,city,load_date,batch_id,error_reason,order_id,product_id,quantity,order_date,amount,payment_id,payment_method,payment_status,payment_date
+stg_customer,105,Ravi Teja,,2026-10-11,,Missing values: city,,,,,,,,,
+stg_customer,106,,Delhi,2026-10-11,,Missing values: name,,,,,,,,,
+stg_customer,,Unknown Customer,Hyderabad,2026-10-14,,Missing values: customer_id,,,,,,,,,
+stg_customer,,Unknown Customer,Hyderabad,2026-10-14,,Missing values: customer_id,,,,,,,,,
+stg_customer,,Unknown Customer,Hyderabad,2026-10-14,,Missing values: customer_id,,,,,,,,,
+stg_customer,,Unknown Customer,Hyderabad,2026-10-14,,Missing values: customer_id,,,,,,,,,
+stg_customer,,Unknown Customer,Hyderabad,2026-10-14,,Missing values: customer_id,,,,,,,,,
+stg_orders,106,,,,,Missing values: order_id,,206,1,2026-10-15,750.00,,,,
+stg_orders,106,,,,,Missing values: order_id,,206,1,2026-10-15,750.00,,,,
+stg_orders,106,,,,,Missing values: order_id,,206,1,2026-10-15,750.00,,,,
+stg_orders,106,,,,,Missing values: order_id,,206,1,2026-10-15,750.00,,,,
+stg_orders,106,,,,,Missing values: order_id,,206,1,2026-10-15,750.00,,,,
+stg_payment,,,,,,Missing values: payment_id,1022,,,,750.00,,Cash,Success,2026-10-15
+stg_payment,,,,,,Missing values: payment_id,1022,,,,750.00,,Cash,Success,2026-10-15
+stg_payment,,,,,,Missing values: payment_id,1022,,,,750.00,,Cash,Success,2026-10-15
+stg_payment,,,,,,Missing values: payment_id,1022,,,,750.00,,Cash,Success,2026-10-15
+stg_payment,,,,,,Missing values: payment_id,1022,,,,750.00,,Cash,Success,2026-10-15

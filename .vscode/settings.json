@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./PysparkETL_Project/PysparkJobs"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}

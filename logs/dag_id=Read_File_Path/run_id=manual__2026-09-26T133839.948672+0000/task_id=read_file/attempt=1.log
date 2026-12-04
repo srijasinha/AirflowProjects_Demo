@@ -1,0 +1,118 @@
+{"timestamp":"2026-09-26T13:38:41.047587Z","level":"info","event":"::group::Pre Execute","logger":"task","filename":"task_runner.py","lineno":2412}
+{"timestamp":"2026-09-26T13:38:41.072840Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags","task_id":"read_file","dag_id":"Read_File_Path","try_number":1,"run_id":"manual__2026-09-26T13:38:39.948672+00:00","map_index":-1,"ti_id":"01a0ddf0-7ad7-71e7-9b2c-3dce4cec1512","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":304}
+{"timestamp":"2026-09-26T13:38:41.074151Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/DynamicFilePath.py","task_id":"read_file","dag_id":"Read_File_Path","try_number":1,"run_id":"manual__2026-09-26T13:38:39.948672+00:00","map_index":-1,"ti_id":"01a0ddf0-7ad7-71e7-9b2c-3dce4cec1512","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":460}
+{"timestamp":"2026-09-26T13:38:41.084115Z","level":"info","event":"Worker startup parse complete","bundle_name":"dags-folder","bundle_version":null,"dag_file":"DynamicFilePath.py","dag_id":"Read_File_Path","bundle_prepare_ms":2,"dag_file_parse_ms":10,"task_id":"read_file","try_number":1,"run_id":"manual__2026-09-26T13:38:39.948672+00:00","map_index":-1,"ti_id":"01a0ddf0-7ad7-71e7-9b2c-3dce4cec1512","logger":"task","filename":"task_runner.py","lineno":1073}
+{"timestamp":"2026-09-26T13:38:41.104335Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.104941Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.105460Z","level":"info","event":"Current task name:read_file","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.105914Z","level":"info","event":"Dag name:Read_File_Path","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.104658Z","level":"info","event":"::endgroup::","task_id":"read_file","dag_id":"Read_File_Path","try_number":1,"run_id":"manual__2026-09-26T13:38:39.948672+00:00","map_index":-1,"ti_id":"01a0ddf0-7ad7-71e7-9b2c-3dce4cec1512","logger":"task","filename":"task_runner.py","lineno":2232}
+{"timestamp":"2026-09-26T13:38:41.108929Z","level":"info","event":"File data: # This sample CSV file is provided by Sample-Files.com. Visit us for more sample files and resources.","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.109436Z","level":"info","event":"ID,Name,Age,Country,Email","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.109911Z","level":"info","event":"1,Name_1,62,Country_1,email_1@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.110359Z","level":"info","event":"2,Name_2,48,Country_2,email_2@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.110820Z","level":"info","event":"3,Name_3,61,Country_3,email_3@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.111283Z","level":"info","event":"4,Name_4,32,Country_4,email_4@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.111786Z","level":"info","event":"5,Name_5,69,Country_5,email_5@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.112241Z","level":"info","event":"6,Name_6,32,Country_6,email_6@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.112745Z","level":"info","event":"7,Name_7,62,Country_7,email_7@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.113200Z","level":"info","event":"8,Name_8,39,Country_8,email_8@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.113646Z","level":"info","event":"9,Name_9,40,Country_9,email_9@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.114086Z","level":"info","event":"10,Name_10,32,Country_0,email_10@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.114526Z","level":"info","event":"11,Name_11,24,Country_1,email_11@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.114994Z","level":"info","event":"12,Name_12,45,Country_2,email_12@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.115432Z","level":"info","event":"13,Name_13,39,Country_3,email_13@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.115874Z","level":"info","event":"14,Name_14,18,Country_4,email_14@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.116313Z","level":"info","event":"15,Name_15,66,Country_5,email_15@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.116781Z","level":"info","event":"16,Name_16,48,Country_6,email_16@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.117223Z","level":"info","event":"17,Name_17,60,Country_7,email_17@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.117661Z","level":"info","event":"18,Name_18,31,Country_8,email_18@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.118098Z","level":"info","event":"19,Name_19,43,Country_9,email_19@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.118540Z","level":"info","event":"20,Name_20,33,Country_0,email_20@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.118971Z","level":"info","event":"21,Name_21,32,Country_1,email_21@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.119407Z","level":"info","event":"22,Name_22,68,Country_2,email_22@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.119843Z","level":"info","event":"23,Name_23,44,Country_3,email_23@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.120279Z","level":"info","event":"24,Name_24,32,Country_4,email_24@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.120727Z","level":"info","event":"25,Name_25,33,Country_5,email_25@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.121160Z","level":"info","event":"26,Name_26,46,Country_6,email_26@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.121592Z","level":"info","event":"27,Name_27,38,Country_7,email_27@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.122032Z","level":"info","event":"28,Name_28,50,Country_8,email_28@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.122474Z","level":"info","event":"29,Name_29,68,Country_9,email_29@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.122909Z","level":"info","event":"30,Name_30,66,Country_0,email_30@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.123345Z","level":"info","event":"31,Name_31,60,Country_1,email_31@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.123770Z","level":"info","event":"32,Name_32,53,Country_2,email_32@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.124203Z","level":"info","event":"33,Name_33,30,Country_3,email_33@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.124647Z","level":"info","event":"34,Name_34,30,Country_4,email_34@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.125078Z","level":"info","event":"35,Name_35,43,Country_5,email_35@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.125503Z","level":"info","event":"36,Name_36,44,Country_6,email_36@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.125935Z","level":"info","event":"37,Name_37,31,Country_7,email_37@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.126383Z","level":"info","event":"38,Name_38,35,Country_8,email_38@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.126861Z","level":"info","event":"39,Name_39,56,Country_9,email_39@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.127296Z","level":"info","event":"40,Name_40,35,Country_0,email_40@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.127728Z","level":"info","event":"41,Name_41,62,Country_1,email_41@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.128179Z","level":"info","event":"42,Name_42,63,Country_2,email_42@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.128624Z","level":"info","event":"43,Name_43,51,Country_3,email_43@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.129057Z","level":"info","event":"44,Name_44,52,Country_4,email_44@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.129507Z","level":"info","event":"45,Name_45,66,Country_5,email_45@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.129961Z","level":"info","event":"46,Name_46,69,Country_6,email_46@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.130451Z","level":"info","event":"47,Name_47,68,Country_7,email_47@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.130918Z","level":"info","event":"48,Name_48,68,Country_8,email_48@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.131353Z","level":"info","event":"49,Name_49,69,Country_9,email_49@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.131820Z","level":"info","event":"50,Name_50,46,Country_0,email_50@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.132252Z","level":"info","event":"51,Name_51,34,Country_1,email_51@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.132687Z","level":"info","event":"52,Name_52,40,Country_2,email_52@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.133145Z","level":"info","event":"53,Name_53,28,Country_3,email_53@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.133593Z","level":"info","event":"54,Name_54,61,Country_4,email_54@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.134035Z","level":"info","event":"55,Name_55,39,Country_5,email_55@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.134451Z","level":"info","event":"56,Name_56,59,Country_6,email_56@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.134888Z","level":"info","event":"57,Name_57,45,Country_7,email_57@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.135300Z","level":"info","event":"58,Name_58,19,Country_8,email_58@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.135729Z","level":"info","event":"59,Name_59,38,Country_9,email_59@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.136152Z","level":"info","event":"60,Name_60,68,Country_0,email_60@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.136589Z","level":"info","event":"61,Name_61,31,Country_1,email_61@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.136999Z","level":"info","event":"62,Name_62,33,Country_2,email_62@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.137442Z","level":"info","event":"63,Name_63,21,Country_3,email_63@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.137888Z","level":"info","event":"64,Name_64,67,Country_4,email_64@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.138412Z","level":"info","event":"65,Name_65,50,Country_5,email_65@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.138924Z","level":"info","event":"66,Name_66,18,Country_6,email_66@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.139378Z","level":"info","event":"67,Name_67,20,Country_7,email_67@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.139848Z","level":"info","event":"68,Name_68,19,Country_8,email_68@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.140310Z","level":"info","event":"69,Name_69,55,Country_9,email_69@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.140765Z","level":"info","event":"70,Name_70,43,Country_0,email_70@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.141256Z","level":"info","event":"71,Name_71,38,Country_1,email_71@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.141706Z","level":"info","event":"72,Name_72,66,Country_2,email_72@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.142169Z","level":"info","event":"73,Name_73,55,Country_3,email_73@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.142595Z","level":"info","event":"74,Name_74,49,Country_4,email_74@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.143038Z","level":"info","event":"75,Name_75,31,Country_5,email_75@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.143472Z","level":"info","event":"76,Name_76,62,Country_6,email_76@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.143908Z","level":"info","event":"77,Name_77,25,Country_7,email_77@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.144341Z","level":"info","event":"78,Name_78,38,Country_8,email_78@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.144785Z","level":"info","event":"79,Name_79,28,Country_9,email_79@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.145225Z","level":"info","event":"80,Name_80,40,Country_0,email_80@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.145653Z","level":"info","event":"81,Name_81,67,Country_1,email_81@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.146084Z","level":"info","event":"82,Name_82,47,Country_2,email_82@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.146545Z","level":"info","event":"83,Name_83,32,Country_3,email_83@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.146976Z","level":"info","event":"84,Name_84,61,Country_4,email_84@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.147408Z","level":"info","event":"85,Name_85,58,Country_5,email_85@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.147835Z","level":"info","event":"86,Name_86,35,Country_6,email_86@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.148259Z","level":"info","event":"87,Name_87,36,Country_7,email_87@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.148757Z","level":"info","event":"88,Name_88,54,Country_8,email_88@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.149293Z","level":"info","event":"89,Name_89,50,Country_9,email_89@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.149751Z","level":"info","event":"90,Name_90,19,Country_0,email_90@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.150196Z","level":"info","event":"91,Name_91,28,Country_1,email_91@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.150635Z","level":"info","event":"92,Name_92,47,Country_2,email_92@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.151073Z","level":"info","event":"93,Name_93,21,Country_3,email_93@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.151500Z","level":"info","event":"94,Name_94,41,Country_4,email_94@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.151930Z","level":"info","event":"95,Name_95,28,Country_5,email_95@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.152362Z","level":"info","event":"96,Name_96,60,Country_6,email_96@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.152830Z","level":"info","event":"97,Name_97,26,Country_7,email_97@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.153260Z","level":"info","event":"98,Name_98,52,Country_8,email_98@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.153691Z","level":"info","event":"99,Name_99,24,Country_9,email_99@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.154116Z","level":"info","event":"100,Name_100,55,Country_0,email_100@example.com","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.154535Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.108957Z","level":"info","event":"Done. Returned value was: None","task_id":"read_file","dag_id":"Read_File_Path","try_number":1,"run_id":"manual__2026-09-26T13:38:39.948672+00:00","map_index":-1,"ti_id":"01a0ddf0-7ad7-71e7-9b2c-3dce4cec1512","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":233}
+{"timestamp":"2026-09-26T13:38:41.109077Z","level":"info","event":"::group::Post Execute","task_id":"read_file","dag_id":"Read_File_Path","try_number":1,"run_id":"manual__2026-09-26T13:38:39.948672+00:00","map_index":-1,"ti_id":"01a0ddf0-7ad7-71e7-9b2c-3dce4cec1512","logger":"task","filename":"task_runner.py","lineno":1580}
+{"timestamp":"2026-09-26T13:38:41.171935Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.172629Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.173177Z","level":"info","event":"Task operator:<Task(PythonOperator): read_file>","logger":"task.stdout"}
+{"timestamp":"2026-09-26T13:38:41.172217Z","level":"info","event":"::endgroup::","task_id":"read_file","dag_id":"Read_File_Path","try_number":1,"run_id":"manual__2026-09-26T13:38:39.948672+00:00","map_index":-1,"ti_id":"01a0ddf0-7ad7-71e7-9b2c-3dce4cec1512","logger":"task","filename":"task_runner.py","lineno":2379}

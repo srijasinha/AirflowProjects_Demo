@@ -1,0 +1,120 @@
+{"timestamp":"2026-10-15T13:33:25.832837Z","level":"info","event":"::group::Pre Execute","logger":"task","filename":"task_runner.py","lineno":2412}
+{"timestamp":"2026-10-15T13:33:29.430319Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags","run_id":"manual__2026-10-15T13:33:24.507362+00:00","try_number":1,"dag_id":"PysparkETL","task_id":"PysparkExample","map_index":-1,"ti_id":"01a13fc4-7eac-721c-b1db-84a80e90f667","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":304}
+{"timestamp":"2026-10-15T13:33:29.431673Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/Pyspark_Dag.py","run_id":"manual__2026-10-15T13:33:24.507362+00:00","try_number":1,"dag_id":"PysparkETL","task_id":"PysparkExample","map_index":-1,"ti_id":"01a13fc4-7eac-721c-b1db-84a80e90f667","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":460}
+{"timestamp":"2026-10-15T13:33:29.517422Z","level":"info","event":"Worker startup parse complete","bundle_name":"dags-folder","bundle_version":null,"dag_file":"Pyspark_Dag.py","dag_id":"PysparkETL","bundle_prepare_ms":2,"dag_file_parse_ms":85,"run_id":"manual__2026-10-15T13:33:24.507362+00:00","try_number":1,"task_id":"PysparkExample","map_index":-1,"ti_id":"01a13fc4-7eac-721c-b1db-84a80e90f667","logger":"task","filename":"task_runner.py","lineno":1073}
+{"timestamp":"2026-10-15T13:33:29.548362Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:29.549093Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:29.549686Z","level":"info","event":"Current task name:PysparkExample","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:29.550196Z","level":"info","event":"Dag name:PysparkETL","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:29.548676Z","level":"info","event":"::endgroup::","run_id":"manual__2026-10-15T13:33:24.507362+00:00","try_number":1,"dag_id":"PysparkETL","task_id":"PysparkExample","map_index":-1,"ti_id":"01a13fc4-7eac-721c-b1db-84a80e90f667","logger":"task","filename":"task_runner.py","lineno":2232}
+{"timestamp":"2026-10-15T13:33:30.768949Z","level":"error","event":"Setting default log level to \"WARN\".","logger":"task.stderr"}
+{"timestamp":"2026-10-15T13:33:30.769649Z","level":"error","event":"To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).","logger":"task.stderr"}
+{"timestamp":"2026-10-15T13:33:30.969029Z","level":"error","event":"26/10/15 13:33:30 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable","logger":"task.stderr"}
+{"timestamp":"2026-10-15T13:33:34.092818Z","level":"info","event":"root","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:34.093569Z","level":"info","event":" |-- id: long (nullable = true)","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:34.094170Z","level":"info","event":" |-- name: string (nullable = true)","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:34.094725Z","level":"info","event":" |-- Gender: string (nullable = true)","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:34.095230Z","level":"info","event":" |-- Grade: string (nullable = true)","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:34.095781Z","level":"info","event":" |-- Marks: long (nullable = true)","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:34.096267Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.529778Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.530492Z","level":"info","event":"| id| name|Gender|Grade|Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.531083Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.531598Z","level":"info","event":"|  1| Puja|     F| Pass|  250|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.532110Z","level":"info","event":"|  2|  Anu|     M| Pass|  230|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.532597Z","level":"info","event":"|  3| Ajay|     F| Fail|  350|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.533119Z","level":"info","event":"|  4|Somya|     M| Fail|  550|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.533624Z","level":"info","event":"|  5|  Ram|     F| Pass|  290|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.534129Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.534723Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.887289Z","level":"info","event":"+---+----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.888056Z","level":"info","event":"| id|name|Gender|Grade|Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.888634Z","level":"info","event":"+---+----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.889133Z","level":"info","event":"|  1|Puja|     F| Pass|  250|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.889619Z","level":"info","event":"|  2| Anu|     M| Pass|  230|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.890152Z","level":"info","event":"+---+----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.890679Z","level":"info","event":"only showing top 2 rows","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:36.891153Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.259374Z","level":"info","event":"+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.260114Z","level":"info","event":"| name|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.260623Z","level":"info","event":"+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.261104Z","level":"info","event":"| Puja|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.261579Z","level":"info","event":"|  Anu|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.262080Z","level":"info","event":"| Ajay|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.262598Z","level":"info","event":"|Somya|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.263077Z","level":"info","event":"|  Ram|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.263557Z","level":"info","event":"+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.264053Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.641250Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.642033Z","level":"info","event":"| id| name|Gender|Grade|Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.642647Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.643137Z","level":"info","event":"|  2|  Anu|     M| Pass|  230|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.643604Z","level":"info","event":"|  3| Ajay|     F| Fail|  350|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.644096Z","level":"info","event":"|  4|Somya|     M| Fail|  550|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.644573Z","level":"info","event":"|  5|  Ram|     F| Pass|  290|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.645056Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.645531Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.986381Z","level":"info","event":"+---+----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.987570Z","level":"info","event":"| id|name|Gender|Grade|Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.988331Z","level":"info","event":"+---+----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.988978Z","level":"info","event":"|  5| Ram|     F| Pass|  290|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.989508Z","level":"info","event":"+---+----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:37.990191Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.320807Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.321685Z","level":"info","event":"| id| name|Gender|Grade|Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.322393Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.323049Z","level":"info","event":"|  3| Ajay|     F| Fail|  350|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.323628Z","level":"info","event":"|  4|Somya|     M| Fail|  550|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.324091Z","level":"info","event":"|  5|  Ram|     F| Pass|  290|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.324538Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.324994Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.645463Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.646627Z","level":"info","event":"| id| name|Gender|Grade|Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.647307Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.647943Z","level":"info","event":"|  1| Puja|     F| Pass|  250|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.648723Z","level":"info","event":"|  2|  Anu|     M| Pass|  230|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.649244Z","level":"info","event":"|  3| Ajay|     F| Fail|  350|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.649763Z","level":"info","event":"|  4|Somya|     M| Fail|  550|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.650312Z","level":"info","event":"|  5|  Ram|     F| Pass|  290|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.650804Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:38.651313Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.046476Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.050326Z","level":"info","event":"| id| name|Gender|Grade|Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.050850Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.051506Z","level":"info","event":"|  4|Somya|     M| Fail|  550|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.051991Z","level":"info","event":"|  3| Ajay|     F| Fail|  350|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.052448Z","level":"info","event":"|  5|  Ram|     F| Pass|  290|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.052857Z","level":"info","event":"|  1| Puja|     F| Pass|  250|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.053291Z","level":"info","event":"|  2|  Anu|     M| Pass|  230|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.053710Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.054197Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.901510Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.902182Z","level":"info","event":"| id| name|Gender|Grade|Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.902730Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.903227Z","level":"info","event":"|  1| Puja|     F| Pass|  250|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.903698Z","level":"info","event":"|  2|  Anu|     M| Pass|  230|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.904158Z","level":"info","event":"|  3| Ajay|     F| Fail|  350|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.904613Z","level":"info","event":"|  4|Somya|     M| Fail|  550|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.905020Z","level":"info","event":"|  5|  Ram|     F| Pass|  290|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.905474Z","level":"info","event":"+---+-----+------+-----+-----+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:39.905919Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.160165Z","level":"info","event":"+---------+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.161016Z","level":"info","event":"|Sum_Marks|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.161581Z","level":"info","event":"+---------+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.162159Z","level":"info","event":"|     1670|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.162692Z","level":"info","event":"+---------+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.163213Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.660501Z","level":"info","event":"+------+-----------+-----------------+-------------+-------------+--------------+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.662576Z","level":"info","event":"|Gender|total_marks|    average_marks|maximum_marks|minimum_marks|employee_count|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.663376Z","level":"info","event":"+------+-----------+-----------------+-------------+-------------+--------------+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.663998Z","level":"info","event":"|     F|        890|296.6666666666667|          350|          250|             3|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.664580Z","level":"info","event":"|     M|        780|            390.0|          550|          230|             2|","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.665155Z","level":"info","event":"+------+-----------+-----------------+-------------+-------------+--------------+","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:40.665789Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:41.427411Z","level":"info","event":"Done. Returned value was: None","run_id":"manual__2026-10-15T13:33:24.507362+00:00","try_number":1,"dag_id":"PysparkETL","task_id":"PysparkExample","map_index":-1,"ti_id":"01a13fc4-7eac-721c-b1db-84a80e90f667","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":233}
+{"timestamp":"2026-10-15T13:33:41.427713Z","level":"info","event":"::group::Post Execute","run_id":"manual__2026-10-15T13:33:24.507362+00:00","try_number":1,"dag_id":"PysparkETL","task_id":"PysparkExample","map_index":-1,"ti_id":"01a13fc4-7eac-721c-b1db-84a80e90f667","logger":"task","filename":"task_runner.py","lineno":1580}
+{"timestamp":"2026-10-15T13:33:41.453851Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:41.454568Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:41.455211Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): PysparkExample>","logger":"task.stdout"}
+{"timestamp":"2026-10-15T13:33:41.454301Z","level":"info","event":"::endgroup::","run_id":"manual__2026-10-15T13:33:24.507362+00:00","try_number":1,"dag_id":"PysparkETL","task_id":"PysparkExample","map_index":-1,"ti_id":"01a13fc4-7eac-721c-b1db-84a80e90f667","logger":"task","filename":"task_runner.py","lineno":2379}
+{"timestamp":"2026-10-15T13:33:41.947323Z","level":"error","event":"\r[Stage 0:>                                                          (0 + 1) / 1]","logger":"task.stderr"}

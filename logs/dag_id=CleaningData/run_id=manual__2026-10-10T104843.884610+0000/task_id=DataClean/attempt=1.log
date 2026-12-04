@@ -1,0 +1,98 @@
+{"timestamp":"2026-10-10T10:48:44.046633Z","level":"info","event":"::group::Pre Execute","logger":"task","filename":"task_runner.py","lineno":2412}
+{"timestamp":"2026-10-10T10:48:44.066946Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":304}
+{"timestamp":"2026-10-10T10:48:44.068983Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/etl_airflow_project/CleanData.py","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":460}
+{"timestamp":"2026-10-10T10:48:44.120783Z","level":"info","event":"Worker startup parse complete","bundle_name":"dags-folder","bundle_version":null,"dag_file":"etl_airflow_project/CleanData.py","dag_id":"CleaningData","bundle_prepare_ms":2,"dag_file_parse_ms":52,"try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"task","filename":"task_runner.py","lineno":1073}
+{"timestamp":"2026-10-10T10:48:44.165769Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.166516Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.167006Z","level":"info","event":"Current task name:DataClean","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.167467Z","level":"info","event":"Dag name:CleaningData","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.166200Z","level":"info","event":"::endgroup::","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"task","filename":"task_runner.py","lineno":2232}
+{"timestamp":"2026-10-10T10:48:44.197600Z","level":"info","event":"Running statement: SHOW TABLES, parameters: None","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":896}
+{"timestamp":"2026-10-10T10:48:44.595769Z","level":"info","event":"Rows affected: 6","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":914}
+{"timestamp":"2026-10-10T10:48:44.597744Z","level":"info","event":"Running statement: SELECT * FROM stg_customer, parameters: None","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":896}
+{"timestamp":"2026-10-10T10:48:44.598495Z","level":"info","event":"Rows affected: 105","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":914}
+{"timestamp":"2026-10-10T10:48:44.599915Z","level":"info","event":"Running statement: SHOW COLUMNS FROM stg_customer, parameters: None","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":896}
+{"timestamp":"2026-10-10T10:48:44.600862Z","level":"info","event":"Rows affected: 4","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":914}
+{"timestamp":"2026-10-10T10:48:44.601637Z","level":"info","event":"Columns: ['customer_id', 'name', 'city', 'load_date']","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.602123Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.602577Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.603044Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.603529Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.603991Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.604475Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.604913Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.605338Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.605796Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.606243Z","level":"info","event":"Valid dates from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.606708Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.607176Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.607655Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.608111Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.608613Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.609076Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.609517Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.609963Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.610385Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.610811Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.611243Z","level":"info","event":"Final cleaned data from stg_customer","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.611664Z","level":"info","event":"Bad records from stg_customer: []","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.612209Z","level":"info","event":"Columns: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'updated_date', 'amount', 'load_date']","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.612667Z","level":"info","event":"Final cleaned data from stg_orders","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.613097Z","level":"info","event":"Bad records from stg_orders: []","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.613556Z","level":"info","event":"Columns: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'updated_date', 'amount', 'load_date']","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.614088Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.614589Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.615105Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.615556Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.615988Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.616441Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.616894Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.617351Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.617780Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.618221Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.618636Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.619072Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.619511Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.619931Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.620345Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.620781Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.621216Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.621666Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.622104Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.622534Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.623010Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.623459Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.623881Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.624316Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.624777Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.625195Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.625602Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.626028Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.626442Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.626864Z","level":"info","event":"Valid dates from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.627291Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.627726Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.628157Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.628588Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.629042Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.629479Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.629926Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.630365Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.630778Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.631211Z","level":"info","event":"Valid business rule","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.631645Z","level":"info","event":"Final cleaned data from stg_products","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.632069Z","level":"info","event":"Bad records from stg_products: []","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.602631Z","level":"info","event":"Running statement: SELECT * FROM stg_orders, parameters: None","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":896}
+{"timestamp":"2026-10-10T10:48:44.602887Z","level":"info","event":"Rows affected: 0","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":914}
+{"timestamp":"2026-10-10T10:48:44.604439Z","level":"info","event":"Running statement: SHOW COLUMNS FROM stg_orders, parameters: None","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":896}
+{"timestamp":"2026-10-10T10:48:44.605230Z","level":"info","event":"Rows affected: 8","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":914}
+{"timestamp":"2026-10-10T10:48:44.606677Z","level":"info","event":"Running statement: SELECT * FROM stg_products, parameters: None","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":896}
+{"timestamp":"2026-10-10T10:48:44.607079Z","level":"info","event":"Rows affected: 40","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":914}
+{"timestamp":"2026-10-10T10:48:44.608481Z","level":"info","event":"Running statement: SHOW COLUMNS FROM stg_products, parameters: None","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":896}
+{"timestamp":"2026-10-10T10:48:44.609234Z","level":"info","event":"Rows affected: 8","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.hooks.airflow.providers.mysql.hooks.mysql.MySqlHook","filename":"sql.py","lineno":914}
+{"timestamp":"2026-10-10T10:48:44.609865Z","level":"info","event":"Done. Returned value was: None","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":233}
+{"timestamp":"2026-10-10T10:48:44.609972Z","level":"info","event":"::group::Post Execute","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"task","filename":"task_runner.py","lineno":1580}
+{"timestamp":"2026-10-10T10:48:44.659314Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.659936Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.660443Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): DataClean>","logger":"task.stdout"}
+{"timestamp":"2026-10-10T10:48:44.659609Z","level":"info","event":"::endgroup::","dag_id":"CleaningData","try_number":1,"run_id":"manual__2026-10-10T10:48:43.884610+00:00","ti_id":"01a1256d-ee74-7399-86b1-174399044443","task_id":"DataClean","map_index":-1,"logger":"task","filename":"task_runner.py","lineno":2379}

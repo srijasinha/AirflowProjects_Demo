@@ -1,0 +1,27 @@
+
+payment_id,order_id,payment_method,payment_status,payment_date,amount
+501,1001,UPI,Success,2026-10-10,55000.00
+502,1002,Credit Card,Success,2026-10-10,50000.00
+503,1003,Debit Card,Success,2026-10-11,6000.00
+504,1004,Cash,Pending,2026-10-11,4500.00
+505,1005,UPI,Success,2026-10-11,3000.00
+506,1006,Net Banking,Success,2026-10-12,3750.00
+507,1007,Credit Card,Failed,2026-10-12,12000.00
+508,1008,UPI,Success,2026-10-12,1000.00
+509,1009,Debit Card,Success,2026-10-13,18000.00
+510,1010,Cash,Success,2026-10-13,8500.00
+511,1011,UPI,Success,2026-10-13,75000.00
+512,1012,Credit Card,Pending,2026-10-14,3600.00
+513,1013,Net Banking,Success,2026-10-14,3200.00
+514,1014,UPI,Success,2026-10-14,3600.00
+515,1015,Debit Card,Success,2026-10-14,5000.00
+515,1015,Debit Card,Success,2026-10-14,5000.00
+516,1016,UPI,Success,-25000.00,2026-10-15
+517,999,UPI,Success,2026-10-15,55000.00
+518,1018,Unknown,Success,2026-10-15,1000.00
+519,1019,Credit Card,Success,invalid-date,4000.00
+520,1020,UPI,Unknown,2026-10-15,4500.00
+521,1021,Debit Card,Success,2026-10-15,invalid
+,1022,Cash,Success,2026-10-15,750.00
+523,1023,UPI,Success,2026-10-15,0.00
+524,1024,UPI,Success,2026-10-15,99999.00

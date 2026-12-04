@@ -1,0 +1,152 @@
+[
+  {
+    "product_id": 201,
+    "stock_quantity": 150,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-10"
+  },
+  {
+    "product_id": 202,
+    "stock_quantity": 200,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-10"
+  },
+  {
+    "product_id": 203,
+    "stock_quantity": 350,
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-11"
+  },
+  {
+    "product_id": 204,
+    "stock_quantity": 120,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-11"
+  },
+  {
+    "product_id": 205,
+    "stock_quantity": 500,
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-11"
+  },
+  {
+    "product_id": 206,
+    "stock_quantity": 450,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-12"
+  },
+  {
+    "product_id": 207,
+    "stock_quantity": 80,
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-12"
+  },
+  {
+    "product_id": 208,
+    "stock_quantity": 1000,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-12"
+  },
+  {
+    "product_id": 209,
+    "stock_quantity": 175,
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-13"
+  },
+  {
+    "product_id": 210,
+    "stock_quantity": 90,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-13"
+  },
+  {
+    "product_id": 211,
+    "stock_quantity": 45,
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-13"
+  },
+  {
+    "product_id": 212,
+    "stock_quantity": 300,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-14"
+  },
+  {
+    "product_id": 213,
+    "stock_quantity": 110,
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-14"
+  },
+  {
+    "product_id": 214,
+    "stock_quantity": 250,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-14"
+  },
+  {
+    "product_id": 215,
+    "stock_quantity": 65,
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-14"
+  },
+  {
+    "product_id": 215,
+    "stock_quantity": 65,
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-14"
+  },
+  {
+    "product_id": 216,
+    "stock_quantity": -10,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-15"
+  },
+  {
+    "product_id": 217,
+    "stock_quantity": "abc",
+    "warehouse_id": "WH02",
+    "last_updated": "2026-10-15"
+  },
+  {
+    "product_id": 218,
+    "stock_quantity": null,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-15"
+  },
+  {
+    "product_id": 999,
+    "stock_quantity": 100,
+    "warehouse_id": "WH03",
+    "last_updated": "2026-10-15"
+  },
+  {
+    "product_id": 220,
+    "stock_quantity": 150,
+    "warehouse_id": "",
+    "last_updated": "2026-10-15"
+  },
+  {
+    "product_id": 221,
+    "stock_quantity": 75,
+    "warehouse_id": "WH02",
+    "last_updated": "invalid-date"
+  },
+  {
+    "product_id": null,
+    "stock_quantity": 200,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-15"
+  },
+  {
+    "product_id": 223,
+    "stock_quantity": 0,
+    "warehouse_id": "WH01",
+    "last_updated": "2026-10-15"
+  },
+  {
+    "product_id": 224,
+    "stock_quantity": 500,
+    "warehouse_id": "WH04",
+    "last_updated": "2026-10-15"
+  }
+]

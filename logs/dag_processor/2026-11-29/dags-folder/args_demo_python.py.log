@@ -1,0 +1,1 @@
+{"timestamp":"2026-11-29T06:07:53.395480Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/args_demo_python.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":460}
